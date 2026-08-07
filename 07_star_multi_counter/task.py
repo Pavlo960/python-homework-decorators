@@ -1,0 +1,18 @@
+import functools
+
+
+def multi_counter(func):
+    """
+    Декоратор, що поєднує closure-стан і зміну результату одночасно:
+    рахує (nonlocal), скільки разів викликали функцію, і повертає
+    рядок у форматі "{результат} (called {N} times)".
+
+    Приклад:
+    @multi_counter
+    def get_status():
+        return "OK"
+
+    get_status() -> "OK (called 1 times)"
+    get_status() -> "OK (called 2 times)"
+    """
+    pass  # видали цей рядок і напиши свій код
